@@ -1,11 +1,369 @@
+// @use '../../styles/abstracts/variables' as *;
+
+// // ========================================
+// // EVENTS SECTION
+// // ========================================
+// .events-section {
+//     padding: 100px 24px 0px;
+//     background: radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.95), transparent 75%), #F8FBFF;
+// }
+
+// .events-container {
+//     width: min(100%, 1100px);
+//     margin-inline: auto;
+// }
+
+// // ========================================
+// // SECTION HEADING
+// // ========================================
+// .events-heading {
+//     text-align: center;
+//     max-width: 650px;
+//     margin: 0 auto 65px;
+// }
+
+// .events-eyebrow {
+//     color: #C49A52;
+//     font-size: 10px;
+//     font-weight: $weight-bold;
+//     letter-spacing: 4px;
+//     margin-bottom: 12px;
+// }
+
+// .events-heading h2 {
+//     color: #173B70;
+//     font-family: $font-heading;
+//     font-size: clamp(43px, 7vw, 62px);
+//     font-style: italic;
+//     font-weight: $weight-regular;
+// }
+
+// .events-description {
+//     color: #64748B;
+//     font-size: 14px;
+//     line-height: 1.9;
+//     max-width: 460px;
+//     margin: 15px auto 25px;
+// }
+
+// .events-date {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     gap: 5px;
+
+//     span {
+//         color: #94A3B8;
+//         font-size: 11px;
+//         letter-spacing: 2px;
+//     }
+
+//     strong {
+//         color: #173B70;
+//         font-family: $font-heading;
+//         font-size: 29px;
+//         font-weight: $weight-semibold;
+//     }
+// }
+
+// // ========================================
+// // EVENT CARDS
+// // ========================================
+// // .events-grid {
+// //     display: grid;
+// //     grid-template-columns: repeat(2, minmax(0, 1fr));
+// //     gap: 30px;
+// //     position: relative;
+// // }
+// .events-grid {
+//     display: grid;
+//     // grid-template-columns: repeat(2, minmax(0, 1fr));
+//     grid-template-columns: minmax(0, 480px);
+//     gap: 30px;
+//     position: relative;
+//     justify-items: center;
+// }
+
+// // .event-card {
+// //     position: relative;
+// //     background: #FFFFFF;
+// //     border: 1px solid rgba(196, 154, 82, 0.45);
+// //     box-shadow: 0 8px 30px rgba(37, 99, 235, 0.08);
+// //     padding: 12px;
+// //     transition: transform $transition-normal, box-shadow $transition-normal;
+
+// //     &::before {
+// //         content: '';
+// //         position: absolute;
+// //         inset: 6px;
+// //         border: 1px solid rgba(196, 154, 82, 0.25);
+// //         pointer-events: none;
+// //     }
+
+// //     &:hover {
+// //         transform: translateY(-5px);
+// //         box-shadow: 0 15px 35px rgba(23, 59, 112, 0.12);
+// //     }
+// // }
+// .event-card {
+//     position: relative;
+//     width: 100%;
+//     max-width: 480px;
+//     background: #FFFFFF;
+//     border: 1px solid rgba(196, 154, 82, 0.45);
+//     box-shadow: 0 8px 30px rgba(37, 99, 235, 0.08);
+//     padding: 12px;
+//     transition: transform $transition-normal, box-shadow $transition-normal;
+
+//     &::before {
+//         content: '';
+//         position: absolute;
+//         inset: 6px;
+//         border: 1px solid rgba(196, 154, 82, 0.25);
+//         pointer-events: none;
+//     }
+
+//     &:hover {
+//         transform: translateY(-5px);
+//         box-shadow: 0 15px 35px rgba(23, 59, 112, 0.12);
+//     }
+// }
+
+// // ========================================
+// // EVENT CARD HEADER
+// // ========================================
+// .event-card-header {
+//     text-align: center;
+//     padding: 35px 15px 25px;
+//     background: #EDF4FF;
+//     position: relative;
+// }
+
+// .event-number {
+//     position: absolute;
+//     top: 15px;
+//     left: 18px;
+//     color: rgba(37, 99, 235, 0.45);
+//     font-family: $font-heading;
+//     font-size: 18px;
+// }
+
+// .event-icon {
+//     width: 52px;
+//     height: 52px;
+//     margin: 0 auto 15px;
+//     border: 1px solid rgba(196, 154, 82, 0.65);
+//     border-radius: 50%;
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+//     color: #2563EB;
+//     background: #FFFFFF;
+// }
+
+// .event-category {
+//     color: #A9823F;
+//     font-size: 9px;
+//     letter-spacing: 2px;
+//     font-weight: $weight-bold;
+// }
+
+// .event-card-header h3 {
+//     color: #173B70;
+//     font-size: clamp(27px, 4vw, 37px);
+//     margin-top: 7px;
+// }
+
+// .event-divider {
+//     display: block;
+//     color: #C49A52;
+//     margin-top: 10px;
+// }
+
+// // ========================================
+// // EVENT CARD BODY
+// // ========================================
+// .event-card-body {
+//     padding: 30px 22px 25px;
+//     position: relative;
+// }
+
+// .event-information {
+//     display: flex;
+//     align-items: flex-start;
+//     gap: 13px;
+//     margin-bottom: 23px;
+//     color: #C49A52;
+
+//     >svg {
+//         flex-shrink: 0;
+//         margin-top: 3px;
+//     }
+
+//     div {
+//         flex: 1;
+//     }
+
+//     span {
+//         display: block;
+//         color: #94A3B8;
+//         font-size: 10px;
+//         letter-spacing: 1.5px;
+//         text-transform: uppercase;
+//         margin-bottom: 5px;
+//     }
+
+//     p {
+//         color: #263B5E;
+//         font-size: 13px;
+//         line-height: 1.7;
+//     }
+// }
+
+// .event-venue-name {
+//     font-family: $font-heading;
+//     font-size: 20px !important;
+//     font-weight: $weight-semibold;
+//     color: #173B70 !important;
+// }
+
+// .event-address {
+//     color: #64748B !important;
+//     margin-top: 3px;
+// }
+
+// // ========================================
+// // DIRECTIONS BUTTON
+// // ========================================
+// .event-directions {
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+//     gap: 10px;
+//     width: 100%;
+//     padding: 13px 15px;
+//     background: #EDF4FF;
+//     border: 1px solid #C49A52;
+//     color: #2563EB;
+//     font-size: 11px;
+//     font-weight: $weight-bold;
+//     letter-spacing: 1px;
+//     border-radius: 6px;
+//     transition: background $transition-normal, color $transition-normal, border-color $transition-normal;
+
+//     span {
+//         font-size: 15px;
+//     }
+
+//     &:hover {
+//         background: #2563EB;
+//         color: #FFFFFF;
+//         border-color: #2563EB;
+//     }
+
+//     &:focus-visible {
+//         outline: 2px solid #2563EB;
+//         outline-offset: 3px;
+//     }
+// }
+
+// // ========================================
+// // CLOSING
+// // ========================================
+// .events-closing {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     gap: 5px;
+//     margin-top: 55px;
+//     text-align: center;
+
+//     span {
+//         color: #C49A52;
+//         font-family: $font-heading;
+//         font-size: 32px;
+//     }
+
+//     p {
+//         color: #64748B;
+//         font-family: $font-heading;
+//         font-size: 20px;
+//         font-style: italic;
+//     }
+// }
+
+// // ========================================
+// // TABLET
+// // ========================================
+// @media (max-width: 768px) {
+//     .events-section {
+//         padding: 75px 20px;
+//     }
+
+//     // .events-grid {
+//     //     gap: 18px;
+//     // }
+//     .events-grid {
+//         display: grid;
+//         grid-template-columns: minmax(0, 480px);
+//         justify-content: center;
+//         gap: 30px;
+//         position: relative;
+//     }
+
+//     .event-card-body {
+//         padding: 25px 15px 20px;
+//     }
+// }
+
+// // ========================================
+// // MOBILE
+// // ========================================
+// @media (max-width: 575px) {
+//     .events-section {
+//         padding: 65px 15px;
+//     }
+
+//     .events-heading {
+//         margin-bottom: 40px;
+//     }
+
+//     .events-grid {
+//         grid-template-columns: 1fr;
+//         gap: 25px;
+//     }
+
+//     .event-card-header {
+//         padding: 30px 15px 22px;
+//     }
+
+//     .event-card-header h3 {
+//         font-size: 34px;
+//     }
+
+//     .event-card-body {
+//         padding: 25px 20px 20px;
+//     }
+
+//     .events-date strong {
+//         font-size: 26px;
+//     }
+// }
+
+// @media (prefers-reduced-motion: reduce) {
+//     .event-card {
+//         transition: none;
+//     }
+// }
+
+
 @use '../../styles/abstracts/variables' as *;
 
-// ========================================
-// EVENTS SECTION
-// ========================================
 .events-section {
-    padding: 100px 24px 0px;
-    background: radial-gradient( ellipse at 50% 30%, rgba(255, 255, 255, 0.95), transparent 75%), #F8FBFF;
+    padding: 100px 24px 0;
+    background: radial-gradient(ellipse at 50% 30%,
+            rgba(255, 255, 255, 0.95),
+            transparent 75%), #F8FBFF;
 }
 
 .events-container {
@@ -13,9 +371,6 @@
     margin-inline: auto;
 }
 
-// ========================================
-// SECTION HEADING
-// ========================================
 .events-heading {
     text-align: center;
     max-width: 650px;
@@ -51,11 +406,13 @@
     flex-direction: column;
     align-items: center;
     gap: 5px;
+
     span {
         color: #94A3B8;
         font-size: 11px;
         letter-spacing: 2px;
     }
+
     strong {
         color: #173B70;
         font-family: $font-heading;
@@ -64,23 +421,26 @@
     }
 }
 
-// ========================================
-// EVENT CARDS
-// ========================================
 .events-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 480px);
+    justify-content: center;
     gap: 30px;
     position: relative;
+    width: 100%;
 }
 
 .event-card {
     position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
     background: #FFFFFF;
     border: 1px solid rgba(196, 154, 82, 0.45);
     box-shadow: 0 8px 30px rgba(37, 99, 235, 0.08);
     padding: 12px;
     transition: transform $transition-normal, box-shadow $transition-normal;
+
     &::before {
         content: '';
         position: absolute;
@@ -88,15 +448,13 @@
         border: 1px solid rgba(196, 154, 82, 0.25);
         pointer-events: none;
     }
+
     &:hover {
         transform: translateY(-5px);
         box-shadow: 0 15px 35px rgba(23, 59, 112, 0.12);
     }
 }
 
-// ========================================
-// EVENT CARD HEADER
-// ========================================
 .event-card-header {
     text-align: center;
     padding: 35px 15px 25px;
@@ -145,9 +503,6 @@
     margin-top: 10px;
 }
 
-// ========================================
-// EVENT CARD BODY
-// ========================================
 .event-card-body {
     padding: 30px 22px 25px;
     position: relative;
@@ -159,13 +514,16 @@
     gap: 13px;
     margin-bottom: 23px;
     color: #C49A52;
+
     >svg {
         flex-shrink: 0;
         margin-top: 3px;
     }
+
     div {
         flex: 1;
     }
+
     span {
         display: block;
         color: #94A3B8;
@@ -174,6 +532,7 @@
         text-transform: uppercase;
         margin-bottom: 5px;
     }
+
     p {
         color: #263B5E;
         font-size: 13px;
@@ -193,9 +552,6 @@
     margin-top: 3px;
 }
 
-// ========================================
-// DIRECTIONS BUTTON
-// ========================================
 .event-directions {
     display: flex;
     align-items: center;
@@ -211,23 +567,23 @@
     letter-spacing: 1px;
     border-radius: 6px;
     transition: background $transition-normal, color $transition-normal, border-color $transition-normal;
+
     span {
         font-size: 15px;
     }
+
     &:hover {
         background: #2563EB;
         color: #FFFFFF;
         border-color: #2563EB;
     }
+
     &:focus-visible {
         outline: 2px solid #2563EB;
         outline-offset: 3px;
     }
 }
 
-// ========================================
-// CLOSING
-// ========================================
 .events-closing {
     display: flex;
     flex-direction: column;
@@ -235,11 +591,13 @@
     gap: 5px;
     margin-top: 55px;
     text-align: center;
+
     span {
         color: #C49A52;
         font-family: $font-heading;
         font-size: 32px;
     }
+
     p {
         color: #64748B;
         font-family: $font-heading;
@@ -248,44 +606,42 @@
     }
 }
 
-// ========================================
-// TABLET
-// ========================================
 @media (max-width: 768px) {
     .events-section {
         padding: 75px 20px;
     }
-    .events-grid {
-        gap: 18px;
-    }
+
     .event-card-body {
         padding: 25px 15px 20px;
     }
 }
 
-// ========================================
-// MOBILE
-// ========================================
 @media (max-width: 575px) {
     .events-section {
         padding: 65px 15px;
     }
+
     .events-heading {
         margin-bottom: 40px;
     }
+
     .events-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 480px);
         gap: 25px;
     }
+
     .event-card-header {
         padding: 30px 15px 22px;
     }
+
     .event-card-header h3 {
         font-size: 34px;
     }
+
     .event-card-body {
         padding: 25px 20px 20px;
     }
+
     .events-date strong {
         font-size: 26px;
     }

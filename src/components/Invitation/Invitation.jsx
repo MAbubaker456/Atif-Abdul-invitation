@@ -110,8 +110,9 @@ function Invitation() {
             </div>
           </div>
 
-          <div className="couple-section invitation-reveal">
-            <div className="couple-profile groom-profile">
+          {/* <div className="couple-section invitation-reveal flex justify-center"> */}
+          <div className="couple-section invitation-reveal flex justify-center items-center w-full text-center">
+            <div className="couple-profile groom-profile ">
               <span className="couple-role text-light-gold">THE GROOM</span>
               <h3 className='text-light-gold'>{couple.groom.name}</h3>
 
@@ -132,13 +133,13 @@ function Invitation() {
               ))}
             </div>
 
-            <div className="couple-ampersand" aria-hidden="true">
+            {/* <div className="couple-ampersand" aria-hidden="true">
               <span />
               <i>&</i>
               <span />
-            </div>
+            </div> */}
 
-            <div className="couple-profile bride-profile">
+            {/* <div className="couple-profile bride-profile">
               <span className="couple-role text-light-gold">THE BRIDE</span>
               <h3 className='text-light-gold'>{couple.bride.name}</h3>
 
@@ -157,7 +158,7 @@ function Invitation() {
                   {detail}
                 </p>
               ))}
-            </div>
+            </div> */}
           </div>
 
           <div className="invitation-date-block invitation-reveal">
@@ -167,7 +168,7 @@ function Invitation() {
               IN SHA ALLAH
             </p>
 
-            <h3 className='text-light-gold'>NIKAH</h3>
+            <h3 className='text-light-gold'>VALIMA</h3>
 
             <p className="invitation-day">{invitation.day}</p>
 

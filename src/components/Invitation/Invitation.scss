@@ -30,7 +30,7 @@
     position: absolute;
     z-index: -1;
     inset: 0;
-    background: radial-gradient( circle at 8% 30%, rgba(37, 99, 235, 0.15), transparent 25%), radial-gradient( circle at 90% 75%, rgba(196, 154, 82, 0.15), transparent 30%);
+    background: radial-gradient(circle at 8% 30%, rgba(37, 99, 235, 0.15), transparent 25%), radial-gradient(circle at 90% 75%, rgba(196, 154, 82, 0.15), transparent 30%);
 }
 
 .invitation-section-inner {
@@ -96,7 +96,7 @@
 .invitation-ornament-divider span {
     width: 45px;
     height: 1px;
-    background: linear-gradient( 90deg, transparent, var(--inv-gold));
+    background: linear-gradient(90deg, transparent, var(--inv-gold));
 }
 
 .invitation-ornament-divider span:last-child {
@@ -252,7 +252,7 @@
 .couple-ampersand span {
     width: 1px;
     height: 40px;
-    background: linear-gradient( transparent, var(--inv-gold), transparent);
+    background: linear-gradient(transparent, var(--inv-gold), transparent);
 }
 
 .couple-ampersand i {
@@ -373,47 +373,71 @@
         min-height: auto;
         padding: 65px 14px 45px;
     }
+
     .invitation-main-content {
         padding: 45px 18px;
     }
+
     .guardians-list {
         grid-template-columns: 1fr;
         gap: 14px;
     }
+
     .couple-section {
         grid-template-columns: 1fr;
         gap: 25px;
         margin: 35px auto;
         padding: 35px 10px;
     }
+
     .couple-ampersand {
         flex-direction: row;
         justify-content: center;
     }
+
     .couple-ampersand span {
         width: 40px;
         height: 1px;
     }
+
     .orbit-one {
         top: 6%;
         left: 4%;
         font-size: 27px;
     }
+
     .orbit-two {
         top: 45%;
         right: 3%;
         font-size: 23px;
     }
+
     .orbit-three {
         right: 8%;
         bottom: 5%;
         font-size: 20px;
     }
+
     .invitation-bottom-ornament {
         gap: 12px;
     }
+
     .invitation-bottom-ornament i {
         font-size: 8px;
         letter-spacing: 0.2em;
+    }
+}
+
+.couple-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    .couple-profile {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
     }
 }

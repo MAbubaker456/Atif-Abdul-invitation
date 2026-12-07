@@ -89,7 +89,7 @@ function Countdown() {
           )}
 
           <p className="countdown-date">
-            Sunday · 10 January 2027
+            Tuesday · 12 January 2027
           </p>
 
           <p className="countdown-hijri arabic-text">

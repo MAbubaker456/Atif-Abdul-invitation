@@ -208,7 +208,8 @@ function EventCard({ event, index }) {
   const headerBackground = isNikah ? nikahBg : valimaBg;
 
   return (
-    <article className="event-card">
+    // <article className="event-card">
+    <article className="event-card mx-auto">
       <div
         className="event-card-header"
         style={{
